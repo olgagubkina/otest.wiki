@@ -25,5 +25,5 @@ _jfgfjghljflh_
 
 All | Very | Cool|
 --- | :---: | ---:
-*one* | 'two' | **three**
+*one* | `two` | **three**
 1 | 2 | 3
