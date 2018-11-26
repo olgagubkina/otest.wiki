@@ -12,4 +12,5 @@ Another H1
    1.подпункт  
 ------------------  
 Цитата:
-> kdfjhkjfghjklfjlhjlkf
+> kdfjhkjfghjklfjlhjlkf  
+<!--more--> 
