@@ -7,5 +7,5 @@ Welcome to the otest wiki!
 Another H1
 ==========
 1. Глава  
----* подпункт  
+- подпункт  
 2. Глава
